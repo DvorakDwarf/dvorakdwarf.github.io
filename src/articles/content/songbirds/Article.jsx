@@ -33,8 +33,7 @@ function Hi() {
       <main>  
         <p>I played Songbirds TTRPG by Snow and wanted to share the play 
           reports I made along the way. The whole thing was typeset in Typst
-           and I left a repository with the <a href='https://github.com/DvorakDwarf/songbirds_play_reports'>source</a> 
-           in case anybody was interested in how to write a similar style of 
+           and I left a repository with the <a href='https://github.com/DvorakDwarf/songbirds_play_reports'>source</a> in case anybody was interested in how to write a similar style of 
            thing.</p>
         
         <embed src={session1} width="100%" height="1080px"/>
