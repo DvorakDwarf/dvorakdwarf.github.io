@@ -28,5 +28,11 @@
         "slug": "blobgen",
         "title": "Blobgen: how to generate the universe in 3 mildly convoluted steps",
         "path": "content/blobgen"
+    },
+    {
+        "date": "2026-12-29T22:02:41Z",
+        "slug": "songbirds",
+        "title": "Songbirds TTRPG play reports of Chevalier module",
+        "path": "content/songbirds"
     }
 ]
