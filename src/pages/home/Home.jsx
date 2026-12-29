@@ -47,6 +47,24 @@ function Home() {
         <span>Help from <a href='https://github.com/zeromero-dev'>zeromero</a></span>
       </div>
     </div>
+    <div className="cool-people">
+      <div className="love">
+        <span>Some cool people whose websites I've found</span>
+        <span>(<i>If you are one of these I'd love to talk</i>)</span>
+      </div>
+      <div className="_8831">
+        <a href='https://yugoslavia.best/'> <img src={require('../../images/blinchik.gif')} alt="Engineer TF2 with the text 'Blinchik' on the right"></img> </a>
+        <a href="https://spax.zone/"><img src="https://spax.zone/buttons/spaxdotzone.gif" alt="The text 'Spax Dot Zone' on a starry background, the 'Dot' text is blinking"/> </a>
+        <a href='https://notnite.com/'> <img src={require('../../images/notnite.png')} alt="The text 'Notnite' on a checkerboard background"></img> </a>
+	      <a href='https://sdomi.pl/'><img src="//sdomi.pl/img/button.bmp" alt="An 88x31 button. Witch hat on the left, text 'sdomi' on the right. The background is procedurally generated every 30 or so seconds." title="sdomi's webpage"/> </a>   
+        <a href='https://dark-firepit.cloud/'> <img src={require('../../images/dark-firepit.png')} alt="A purple flame firepit left of text saying 'dark-firepit'"></img> </a>
+        <a href="https://lobokoni.neocities.org/"><img src="https://lobokoni.neocities.org/button.png" alt="The text 'Lobokoni' split in the middle by a cute character" /></a>
+      </div>
+      <div className="love">
+        <span>These people don't have a banner but I'd like to put them here anyway:</span>
+        <span><a href="https://100r.co/site/home.html">100 Rabbits</a></span>
+      </div>
+    </div>
     <Footer />
     </div>
   );

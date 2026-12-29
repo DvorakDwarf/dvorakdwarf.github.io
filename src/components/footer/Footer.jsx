@@ -24,8 +24,6 @@ function Footer() {
           </a>
         <iframe src="//incr.easrng.net/badge?key=histidinedwarf" title="increment badge" width="88" height="31" frameborder="0">
         </iframe>
-        <a href='https://yugoslavia.best/'> <img src={require('../../images/blinchik.gif')}></img> </a>
-        {/* <img src={require('../../images/delete-twitter.gif')}></img> */}
         <img src={require('../../images/anydamn.gif')}></img>
         <img src={require('../../images/webpassion.png')}></img>
       </div>
